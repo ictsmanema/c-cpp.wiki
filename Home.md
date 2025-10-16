@@ -1,4 +1,4 @@
-# Modul Ekskul ICT: Pemrograman C / C++
+# Modul ICTSmanema: Pemrograman C / C++
 Welcome to the first ictsmanema wiki!! >_<   
 Selamat datang di materi c/c++ ICTSmanema :D   
 
