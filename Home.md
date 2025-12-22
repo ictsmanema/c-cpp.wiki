@@ -23,7 +23,7 @@ Tujuan materi:
 | No | Judul Modul | Materi Utama |
 |:--:|:-------------|:--------------|
 | 0 | [Instalasi dan Persiapan Lingkungan C/C++](https://github.com/ictsmanema/c-cpp/wiki/Modul-0-%E2%80%94-Instalasi-dan-Persiapan-Lingkungan-C-CPP#%EF%B8%8F-modul-0--instalasi-dan-persiapan-lingkungan-cc) | - Pengantar bahasa C & C++<br>- Instalasi compiler (GCC, MinGW, Clang)<br>- Setup Code::Blocks / VSCode<br>- Menjalankan program pertama<br>- Kompilasi via terminal |
-| Spesial | [Windows Subsystem for Linux (WSL)](./Spesial:-WSL) | - Pengenalan WSL dan CLI<br>|
+| Spesial | [Windows Subsystem for Linux (WSL)](https://github.com/ictsmanema/c-cpp/wiki/Modul-Spesial-%E2%80%94-CLI-dan-WSL) | - Pengenalan CLI dan WSL<br>|
 | 1 | [Dasar Pemrograman C](./Modul-1:-Dasar-Pemrograman-C) | - Struktur dasar program (`main()`, `#include`)<br>- Tipe data & variabel<br>- Input-output (`scanf`, `printf`)<br>- Operator aritmetika & logika<br>- Komentar & gaya penulisan<br>**Library:** `<stdio.h>`, `<stdlib.h>`, `<math.h>` |
 | 2 | [Percabangan (Branching)](./Modul-2:-Percabangan) | - `if`, `else if`, `else`<br>- `switch` & `case`<br>- Operator ternary (`?:`)<br>- Studi kasus: kelulusan, kategori nilai |
 | 3 | [Perulangan (Looping)](./Modul-3:-Perulangan) | - `for`, `while`, `do...while`<br>- `break` & `continue`<br>- Nested loop<br>- Studi kasus: tabel perkalian, pola bintang |
