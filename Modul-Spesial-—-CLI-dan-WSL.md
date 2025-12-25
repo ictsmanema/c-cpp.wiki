@@ -203,28 +203,22 @@ belajar-c-cpp/
     └── cli.txt
 ```
 
-📌 **Tips organisasi:**
-
-* Satu folder = satu modul
-* Nama file jelas
-* Jangan campur `.c` dan `.cpp`
-
 ---
 
-## 🧩 Latihan Modul Spesial
+## Latihan Modul Spesial
 
-### 🧪 Latihan 1
+### Latihan 1
 
 * Buka Ubuntu (WSL)
 * Jalankan `pwd`, `ls`, `cd`
 
-### 🧪 Latihan 2
+### Latihan 2
 
 * Buat folder `latihan_cli`
 * Buat file `test.c`
 * Isi dengan `printf("Belajar CLI\n");`
 
-### 🧪 Latihan 3
+### Latihan 3
 
 * Compile dan jalankan lewat terminal
 
@@ -241,11 +235,10 @@ belajar-c-cpp/
 
 ## ✅ Checklist
 
-☑ Paham apa itu CLI
-☑ Bisa pakai perintah dasar
-☑ Bisa install & buka WSL
-☑ Bisa compile C di Ubuntu
-☑ Siap masuk Modul 1
+☑ Paham apa itu CLI <br>
+☑ Bisa pakai perintah dasar <br>
+☑ Bisa install & buka WSL <br>
+☑ Bisa compile C di Ubuntu <br>
 
 ---
 
