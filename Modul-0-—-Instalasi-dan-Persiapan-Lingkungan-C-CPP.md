@@ -1,5 +1,18 @@
 # ⚙️ Modul 0 — Instalasi dan Persiapan Lingkungan C/C++
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="80"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="80"/>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-C-blue.svg"/>
+  <img src="https://img.shields.io/badge/Language-C++-00599C.svg"/>
+  <img src="https://img.shields.io/badge/Level-Pemula-success.svg"/>
+  <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-lightgrey.svg"/>
+  <img src="https://img.shields.io/badge/Compiler-GCC%20%7C%20G++-orange.svg"/>
+</p>
+
 ## 🎯 Tujuan Pembelajaran
 Setelah mempelajari modul ini, kamu akan mampu:
 - Memahami perbedaan bahasa C dan C++
