@@ -35,7 +35,7 @@
 | Bahasa C | C11 / C17 |
 | Bahasa C++ | C++17 / C++20 |
 | Compiler | GCC 9+ |
-| Terminal | WSL 2 (Ubuntu 22.04 LTS) |
+| Terminal | WSL 2 (Ubuntu 24.04.3 LTS) |
 | Editor/IDE | VS Code |
 
 ---
