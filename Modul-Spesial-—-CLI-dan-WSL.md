@@ -25,6 +25,7 @@ Contoh CLI:
 - Terminal (Linux / macOS)
 - Command Prompt (Windows)
 - PowerShell
+- Termux (Mobile)
 - WSL Ubuntu
 
 **Berbeda dengan GUI** (Graphical User Interface) yang menggunakan mouse dan klik.
@@ -38,8 +39,6 @@ Karena:
 - Lebih cepat dan ringan
 - Digunakan di server & sistem Linux
 - Hampir semua error log muncul di CLI
-
-> Programmer tanpa CLI ibarat montir tanpa kunci
 
 ---
 
