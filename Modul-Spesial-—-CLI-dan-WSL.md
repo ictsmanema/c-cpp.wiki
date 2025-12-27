@@ -93,6 +93,33 @@ Dengan WSL:
 
 ---
 
+## 🛂 Persyaratan Sebelum Instalasi WSL
+**Step 1** <br>
+Cek ke bagian setting Windows.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/66cb2e39-24be-45f4-8363-4de90c626271" /> <br>
+Ke menu `system`.<br> 
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/9bbcfd91-4fc1-4ce0-9c59-c3e69b9303b6" /> <br>
+Scroll ke bawah cari `About`. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/5834419b-0b59-4d0e-a3b2-d840c7af28f2" /> <br>
+Cek di bagian `This operating system`. Pastikan `OS build`nya di atas angka 18362, karena bisa menggunakan WSL 2.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/6b883205-34b1-4eb5-97ad-fd32ac85a4b3" /> <br>
+
+**Step 2** <br>
+Balik ke menu setting. Pada pencarian cari `Developer`, lalu klik `Use developer features`.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/c5008de3-d8f9-454d-a74f-36a1b6e92f1c" /> <br>
+Scroll ke bawah sampai menemukan `Developer Mode`. Hidupkan opsi tersebut. Kalau muncul pop-up tinggal di "yes" saja.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/54c62cd9-0f89-4373-bc74-bdf5fd8c96b3" /> <br>
+
+**Step 3** <br>
+Balik lagi ke menu setting. Pada pencarian cari `Turn Windows features`. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/7606ba64-1e9a-41d2-8a70-9bc8fc71bd0f" /> <br>
+Setelah muncul. Scroll ke bawah, cari `Virtual Machine Platform` dan `Windows Subsystem for Linux`. Centang keduanya. Klik `OK`. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/9e847075-2f39-4bc3-b3a4-4233f20c928d" /> <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/ad239c84-e8ac-481e-8a37-547f45f82d4d" /> <br>
+<img width="800" halt="Image" src="https://github.com/user-attachments/assets/0a28fc2e-874b-4efe-87d0-540b5d05af1a" /> <br>
+Tunggu prosesnya selesai hingga Windows ngeluarin pop-up buat ngerestart. Silakan restart juga device teman2.<br>
+
+---
 ## ⚙️ Instalasi WSL + Ubuntu (Windows)
 
 ### 1️⃣ Aktifkan WSL
