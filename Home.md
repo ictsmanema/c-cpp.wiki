@@ -32,7 +32,7 @@ Tujuan materi:
 | 6 | [Pointer](./Modul-6:-Pointer) | - Konsep alamat memori<br>- Operator `&` dan `*`<br>- Pointer & array<br>- Pointer ke fungsi<br>- Studi kasus: tukar nilai |
 | 7 | [Struct dan Array of Struct](./Modul-7:-Struct) | - Definisi `struct`<br>- Akses anggota struct<br>- Array of struct<br>- Studi kasus: data siswa (nama, NIS, nilai) |
 | 8 | [File Handling](./Modul-8:-File-Handling) | - Membuka & menulis file (`fopen`, `fprintf`)<br>- Membaca file eksternal<br>- Menangani error<br>- Studi kasus: simpan data nilai ke `.txt` |
-| 9 | [Dasar C++](./Modul-9:-Dasar-C++) | - Perbedaan utama C dan C++<br>- `cin`, `cout`, `using namespace std;`<br>- Komentar `//` & `/* */`<br>- **Library:** `<iostream>`, `<cmath>`, `<iomanip>` |
+| 9 | [Dasar C++](./Modul-9:-Dasar-C++) | - Perbedaan utama C dan C++<br>- `cin`, `cout`, `using namespace std;`, dan **Library:** `<iostream>`<br>- Komentar `//` & `/* */`<br>- Operasi aritmatika, logika, dan bitwise |
 | 10 | [Array dan String (C++)](./Modul-10:-Array-dan-String-(C++)) | - Array & String<br>- Operasi dasar string (`.length()`, `.substr()`, `.append()`, `.compare()`)<br>- Input-output string dengan `getline()`<br>- Studi kasus: daftar nama siswa<br>**Library:** `<string>`, `<vector>` |
 | 11 | [Percabangan dan Perulangan (C++)](./Modul-11:-Percabangan-dan-Perulangan-(C++)) | - Sintaks `if`, `switch`, `for`, `while`, `do...while` di C++<br>- Penulisan lebih ringkas & modern<br>- Studi kasus: kalkulator sederhana, menu interaktif |
 | 12 | [Fungsi, Struct, dan Class (C++)](./Modul-12:-Fungsi-Struct-Class-(C++)) | - Fungsi & overloading<br>- Struct di C++<br>- Dasar `class` & `object`<br>- Constructor & destructor<br>- Studi kasus: class `Mahasiswa` |
