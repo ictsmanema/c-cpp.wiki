@@ -70,13 +70,13 @@
 | Spesial | [CLI & Windows Subsystem for Linux (WSL)](https://github.com/ictsmanema/c-cpp/wiki/Modul-Spesial-%E2%80%94-CLI-dan-WSL) | - Pengenalan CLI<br>- WSL & Ubuntu<br>- Perintah dasar Linux |
 | Bonus | [Algoritma dan Logika Pemrograman](./Bonus:-Algoritma-dan-Logika) | - Flowchart & pseudocode<br>- Searching & sorting dasar<br>- Studi kasus: urutkan nilai siswa |
 | 1 | [Dasar Pemrograman C](./Modul-1:-Dasar-Pemrograman-C) | - Struktur dasar program (main(), #include)<br>- Tipe data & variabel<br>- Input-output (scanf, printf)<br>- Operator aritmetika & logika<br>- Komentar & gaya penulisan<br>**Library:** <stdio.h>, <stdlib.h>, <math.h> | 
-| 2 | [Percabangan (Branching)](./Modul-2:-Percabangan) | - if, else if, else<br>- switch & case<br>- Operator ternary (?:)<br>- Studi kasus: kelulusan, kategori nilai | 
-| 3 | [Perulangan (Looping)](./Modul-3:-Perulangan) | - for, while, do...while<br>- break & continue<br>- Nested loop<br>- Studi kasus: tabel perkalian, pola bintang | 
+| 2 | [Percabangan (Branching) (C)](./Modul-2:-Percabangan) | - if, else if, else<br>- switch & case<br>- Operator ternary (?:)<br>- Studi kasus: kelulusan, kategori nilai | 
+| 3 | [Perulangan (Looping) (C)](./Modul-3:-Perulangan) | - for, while, do...while<br>- break & continue<br>- Nested loop<br>- Studi kasus: tabel perkalian, pola bintang | 
 | 4 | [Array dan String (C)](./Modul-4:-Array-dan-String-(C)) | - Array 1D & 2D<br>- Operasi dasar array<br>- String (char[], strlen, strcmp)<br>- Studi kasus: daftar nama siswa<br>**Library:** <string.h> | 
-| 5 | [Fungsi dan Prosedur](./Modul-5:-Fungsi) | - Deklarasi & pemanggilan fungsi<br>- Parameter & return value<br>- Fungsi rekursif<br>- Studi kasus: faktorial, bilangan prima | 
-| 6 | [Pointer](./Modul-6:-Pointer) | - Konsep alamat memori<br>- Operator & dan *<br>- Pointer & array<br>- Pointer ke fungsi<br>- Studi kasus: tukar nilai | 
-| 7 | [Struct dan Array of Struct](./Modul-7:-Struct) | - Definisi struct<br>- Akses anggota struct<br>- Array of struct<br>- Studi kasus: data siswa (nama, NIS, nilai) | 
-| 8 | [File Handling](./Modul-8:-File-Handling) | - Membuka & menulis file (fopen, fprintf)<br>- Membaca file eksternal<br>- Menangani error<br>- Studi kasus: simpan data nilai ke .txt | 
+| 5 | [Fungsi dan Prosedur (C)](./Modul-5:-Fungsi) | - Deklarasi & pemanggilan fungsi<br>- Parameter & return value<br>- Fungsi rekursif<br>- Studi kasus: faktorial, bilangan prima | 
+| 6 | [Pointer (C)](./Modul-6:-Pointer) | - Konsep alamat memori<br>- Operator & dan *<br>- Pointer & array<br>- Pointer ke fungsi<br>- Studi kasus: tukar nilai | 
+| 7 | [Struct dan Array of Struct (C)](./Modul-7:-Struct) | - Definisi struct<br>- Akses anggota struct<br>- Array of struct<br>- Studi kasus: data siswa (nama, NIS, nilai) | 
+| 8 | [File Handling (C)](./Modul-8:-File-Handling) | - Membuka & menulis file (fopen, fprintf)<br>- Membaca file eksternal<br>- Menangani error<br>- Studi kasus: simpan data nilai ke .txt | 
 | 9 | [Dasar C++](./Modul-9:-Dasar-C++) | - Pengenalan bahasa C++<br>- cin, cout, using namespace std;, dan **Library:** `<iostream>` <br>- Komentar // & /* */<br>- Operasi aritmatika, logika, dan bitwise | 
 | 10 | [Array dan String (C++)](./Modul-10:-Array-dan-String-(C++)) | - Array & String<br>- Operasi dasar string (.length(), .substr(), .append(), .compare())<br>- Input-output string dengan getline()<br>- Studi kasus: daftar nama siswa<br>**Library:** `<string>`, `<vector>` | 
 | 11 | [Percabangan dan Perulangan (C++)](./Modul-11:-Percabangan-dan-Perulangan-(C++)) | - Sintaks if, switch, for, while, do...while di C++<br>- Penulisan lebih ringkas & modern<br>- Studi kasus: kalkulator sederhana, menu interaktif | 
