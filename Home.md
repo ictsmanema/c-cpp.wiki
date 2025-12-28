@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <b>Welcome to the Ictsmanema wiki!! >_<</b><br>
+  <b>Welcome to the ICTSmanema wiki!! >_<</b><br>
   <b>Selamat datang di materi C / C++</b>
 </p>
 
