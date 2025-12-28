@@ -1,4 +1,4 @@
-# 🖥️ Modul Spesial — CLI & WSL (Ubuntu)
+# 🖥️ Modul 0.5 — CLI & WSL (Ubuntu)
 
 > Modul ini disarankan dipelajari sebelum masuk ke Modul 1  
 > karena hampir seluruh proses kompilasi dan debugging C/C++  
@@ -126,21 +126,55 @@ Tunggu prosesnya selesai hingga Windows ngeluarin pop-up buat ngerestart. Silaka
 Buka **PowerShell (Run as Administrator)** lalu jalankan:
 
 ```powershell
-wsl --install
+wsl
+```
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/462e4908-b5df-405d-a8a6-186c2b88b3e1" /> <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/09aed4db-8ff8-4be6-9483-c82338637e6b" /> <br>
+Error tersebut muncul karena WSL belum terdapat distro Linux. Cek lagi, apakah WSL sudah berada di versi 2 atau belum dengan menggunakan command di powershell atau cmd : <br>
+
+```powershell
+wsl --version
+```
+<br>
+Maka akan keluar seperti gambar :<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/75f055c0-a5a0-45a8-8182-4e0af10ae7fe" /> <br>
+
+Jika belum di versi 2, coba gunakan command powershell/cmd berikut:<br>
+```powershell
+wsl --set-default-version 2
 ```
 
-> Jika diminta restart, **restart Windows**.
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/3ed61c52-0304-4823-980a-054f49222910" /> <br>
+
+Kalau masih belum bisa, teman2 bisa cek tutorial ini:<br>
+[Tutorial WSL yang ngeyel g mau berubah dari WSL 1 ke WSL 2](https://youtu.be/mWG-ck2h34E?si=Z7lS_FqqIQe5Wdst) <br>
+Atau sumber lain yang teman2 temuin. <br>
 
 ---
 
 ### 2️⃣ Install Ubuntu
 
-Biasanya Ubuntu akan terinstal otomatis.
-Jika belum:
+Ketik pada command : <br>
+```powershell
+wsl --list --online
+```
+Lalu teman2 bebas mau memilih distro mana, tapi disarankan `Ubuntu` karena ramah buat pemula.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/226deeed-0c8f-49be-868c-4c3be40dcbe1" /> <br>
+Ketik command berikut
+```powershell
+wsl --install -d ubuntu
+```
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/9b171785-bc16-4111-853c-29305e421f42" /> <br>
 
-* Buka **Microsoft Store**
-* Cari **Ubuntu**
-* Install **Ubuntu 22.04 LTS**
+Setelah itu akan muncul tampilan seperti ini (tergantung device), klik yes.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/52636d55-5c5b-4e66-b8b6-da93e71ac4ba" /> <br>
+
+Ntar bakal langsung nginstall seperti gambar, tunggu aja sampai instalasi selesai semua.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/da5689a1-c092-420c-a635-71565ef03d95" /> <br>
+
+Kalau sudah selesai, maka seperti tampilan pada gambar. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/09c4e2ea-5099-4c59-bb43-492b8bb766bc" /> <br>
+Kalo udah seperti gambar, maka bisa di close silang terminal atau cmd nya. Terus masuk lagi di terminal, bukan cmd.
 
 ---
 
