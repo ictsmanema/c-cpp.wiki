@@ -67,8 +67,8 @@
 | No | Judul Modul | Materi Utama |
 |:--:|:-------------|:--------------|
 | 0 | [Instalasi dan Persiapan Lingkungan C/C++](https://github.com/ictsmanema/c-cpp/wiki/Modul-0-%E2%80%94-Instalasi-dan-Persiapan-Lingkungan-C-CPP#%EF%B8%8F-modul-0--instalasi-dan-persiapan-lingkungan-cc) | - Pengantar bahasa C & C++<br>- Instalasi compiler (GCC, MinGW, Clang)<br>- Setup VSCode<br>- Menjalankan program pertama<br>- Kompilasi via terminal | 
-| Spesial | [CLI & Windows Subsystem for Linux (WSL)](https://github.com/ictsmanema/c-cpp/wiki/Modul-Spesial-%E2%80%94-CLI-dan-WSL) | - Pengenalan CLI<br>- WSL & Ubuntu<br>- Perintah dasar Linux |
-| Bonus | [Algoritma dan Logika Pemrograman](./Bonus:-Algoritma-dan-Logika) | - Flowchart & pseudocode<br>- Searching & sorting dasar<br>- Studi kasus: urutkan nilai siswa |
+| 0.5 | [CLI & Windows Subsystem for Linux (WSL)](https://github.com/ictsmanema/c-cpp/wiki/Modul-Spesial-%E2%80%94-CLI-dan-WSL) | - Pengenalan CLI<br>- WSL & Ubuntu<br>- Perintah dasar Linux |
+| 0.7 | [Algoritma dan Logika Pemrograman](./Bonus:-Algoritma-dan-Logika) | - Flowchart & pseudocode<br>- Searching & sorting dasar<br>- Studi kasus: urutkan nilai siswa |
 | 1 | [Dasar Pemrograman C](./Modul-1:-Dasar-Pemrograman-C) | - Struktur dasar program (main(), #include)<br>- Tipe data & variabel<br>- Input-output (scanf, printf)<br>- Operator aritmetika & logika<br>- Komentar & gaya penulisan<br>**Library:** <stdio.h>, <stdlib.h>, <math.h> | 
 | 2 | [Percabangan (Branching) (C)](./Modul-2:-Percabangan) | - if, else if, else<br>- switch & case<br>- Operator ternary (?:)<br>- Studi kasus: kelulusan, kategori nilai | 
 | 3 | [Perulangan (Looping) (C)](./Modul-3:-Perulangan) | - for, while, do...while<br>- break & continue<br>- Nested loop<br>- Studi kasus: tabel perkalian, pola bintang | 
