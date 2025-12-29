@@ -76,13 +76,11 @@
 | 5 | [Fungsi dan Prosedur (C)](./Modul-5:-Fungsi) | - Deklarasi & pemanggilan fungsi<br>- Parameter & return value<br>- Fungsi rekursif<br>- Studi kasus: faktorial, bilangan prima | 
 | 6 | [Pointer (C)](./Modul-6:-Pointer) | - Konsep alamat memori<br>- Operator & dan *<br>- Pointer & array<br>- Pointer ke fungsi<br>- Studi kasus: tukar nilai | 
 | 7 | [Struct dan Array of Struct (C)](./Modul-7:-Struct) | - Definisi struct<br>- Akses anggota struct<br>- Array of struct<br>- Studi kasus: data siswa (nama, NIS, nilai) | 
-| 8 | [File Handling (C)](./Modul-8:-File-Handling) | - Membuka & menulis file (fopen, fprintf)<br>- Membaca file eksternal<br>- Menangani error<br>- Studi kasus: simpan data nilai ke .txt | 
-| 9 | [Dasar C++](./Modul-9:-Dasar-C++) | - Pengenalan bahasa C++<br>- cin, cout, using namespace std;, dan **Library:** `<iostream>` <br>- Komentar // & /* */<br>- Operasi aritmatika, logika, dan bitwise | 
-| 10 | [Array dan String (C++)](./Modul-10:-Array-dan-String-(C++)) | - Array & String<br>- Operasi dasar string (.length(), .substr(), .append(), .compare())<br>- Input-output string dengan getline()<br>- Studi kasus: daftar nama siswa<br>**Library:** `<string>`, `<vector>` | 
-| 11 | [Percabangan dan Perulangan (C++)](./Modul-11:-Percabangan-dan-Perulangan-(C++)) | - Sintaks if, switch, for, while, do...while di C++<br>- Penulisan lebih ringkas & modern<br>- Studi kasus: kalkulator sederhana, menu interaktif | 
-| 12 | [Fungsi, Struct, dan Class (C++)](./Modul-12:-Fungsi-Struct-Class-(C++)) | - Fungsi & overloading<br>- Struct di C++<br>- Dasar class & object<br>- Constructor & destructor<br>- Studi kasus: class Mahasiswa | 
-| 13 | [File Handling (C++)](./Modul-13:-File-Handling-(C++)) | - File input-output dengan fstream<br>- Membaca & menulis file .txt<br>- Studi kasus: catatan nilai siswa<br>**Library:** `<fstream>` | 
-| 14 | [Mini Project](./Modul-14:-Mini-Project) | - Proyek integrasi konsep:<br> 1. Manajemen Data Siswa<br> 2. Game Tebak Angka<br> 3. Aplikasi Kasir<br>| 
+| 8 | [Dasar C++](./Modul-9:-Dasar-C++) | - Pengenalan bahasa C++<br>- cin, cout, using namespace std;, dan **Library:** `<iostream>` <br>- Komentar // & /* */<br>- Operasi aritmatika, logika, dan bitwise | 
+| 9 | [Array dan String (C++)](./Modul-10:-Array-dan-String-(C++)) | - Array & String<br>- Operasi dasar string (.length(), .substr(), .append(), .compare())<br>- Input-output string dengan getline()<br>- Studi kasus: daftar nama siswa<br>**Library:** `<string>`, `<vector>` | 
+| 10 | [Percabangan dan Perulangan (C++)](./Modul-11:-Percabangan-dan-Perulangan-(C++)) | - Sintaks if, switch, for, while, do...while di C++<br>- Penulisan lebih ringkas & modern<br>- Studi kasus: kalkulator sederhana, menu interaktif | 
+| 11 | [Fungsi, Struct, dan Class (C++)](./Modul-12:-Fungsi-Struct-Class-(C++)) | - Fungsi & overloading<br>- Struct di C++<br>- Dasar class & object<br>- Constructor & destructor<br>- Studi kasus: class Mahasiswa |  
+| 12 | [Mini Project](./Modul-14:-Mini-Project) | - Proyek integrasi konsep:<br> 1. Manajemen Data Siswa<br> 2. Game Tebak Angka<br> 3. Aplikasi Kasir<br>| 
 
 ---
 
