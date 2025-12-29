@@ -45,7 +45,7 @@
 - Mengenalkan **konsep dasar pemrograman**
 - Mengasah **logika, problem solving, dan debugging**
 - Membangun **proyek kecil berbasis C / C++**
-- Menjadi fondasi di **proyek lanjutan, mapel komputer/IT, kompetisi, hingga perkuliahan**
+- Menjadi pondasi di **proyek lanjutan, mapel komputer/IT, kompetisi, hingga perkuliahan**
 
 ---
 
