@@ -1,4 +1,20 @@
 # 🖥️ Modul 0.5 — CLI & WSL (Ubuntu)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="80"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original.svg" width="80"/>
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" width="80"/>
+</p>
+
+<p align="center">
+
+![Terminal](https://img.shields.io/badge/Terminal-Bash-black?logo=gnu-bash)
+![WSL](https://img.shields.io/badge/WSL-WSL2-0078D6?logo=windows)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%20LTS-E95420?logo=ubuntu)
+![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?logo=linux)
+![Compiler](https://img.shields.io/badge/Compiler-GCC-orange?logo=gnu)
+<img src="https://img.shields.io/badge/Level-Intermediate-yellow.svg"/>
+
+</p>
 
 > Modul ini disarankan dipelajari sebelum masuk ke Modul 1  
 > karena hampir seluruh proses kompilasi dan debugging C/C++  
