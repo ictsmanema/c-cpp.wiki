@@ -174,21 +174,41 @@ Ntar bakal langsung nginstall seperti gambar, tunggu aja sampai instalasi selesa
 
 Kalau sudah selesai, maka seperti tampilan pada gambar. <br>
 <img width="800" alt="Image" src="https://github.com/user-attachments/assets/09c4e2ea-5099-4c59-bb43-492b8bb766bc" /> <br>
-Kalo udah seperti gambar, maka bisa di close silang terminal atau cmd nya. Terus masuk lagi di terminal, bukan cmd.
+Kalo udah seperti gambar, maka bisa di close silang terminal atau cmd nya. Terus masuk lagi di terminal (bukan yang CMD). <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/80054d90-253d-4d82-9325-443de2eeea91" /> <br>
+Pilih yang ada panah ke bawah. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/eb1cd480-9010-473d-a89b-3899dd0b9172" /> <br>
+Lalu akan ada muncul `Ubuntu`. Nah, bisa diklik.<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/5548d668-e09e-4ea9-bdf1-39cf260ad0ee" /> <br>
 
 ---
 
 ### 3️⃣ Setup Ubuntu
 
-Saat pertama kali dibuka:
+Saat pertama kali dibuka: <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/f81a7884-dca2-4292-b115-6e5ae966b4a2" /> <br>
 
-* Buat **username**
-* Buat **password** (tidak tampil saat diketik)
+* Buat **username** (nama bebas sesuai selera teman2).<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/2ac4eaf1-a9cc-4cc6-aa44-0e881b3f4a3e" /> <br>
+* Buat **password** (juga bebas, sesuai selera teman2. Yang penting mudah dihafal dan singkat aja) (tidak tampil saat diketik).<br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/82cb2c02-042e-4332-8e7d-1226dea4d591" /> <br>
+
+Tunggu prosesnya seperti gambar sampai selesai. <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/93b8c606-b2f9-4eb7-9db9-fe76d3c72a6f" /> <br>
+
+Kalau sudah tampilannya bakal seperti ini (bisa seperti yang ada di page belakang atau depannya). <br>
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/27eee315-792d-4521-a754-e9e520cc7f9a" /> <br>
+
+できた!! WSL Ubuntu sudah siap untuk dipakai.
 
 ---
 
 ## 🧪 Cek Instalasi Compiler di WSL
-
+Langkah paling awal saat di WSL Ubuntu, teman2 bisa gunakan command ini untuk update package dari Ubuntu ke yang terbaru. <br>
+```bash
+sudo apt update && sudo apt upgrade -y
+```
+Untuk mengecek apakah compiler gcc & g++ sudah ada apa belum bisa command ini
 ```bash
 gcc --version
 g++ --version
@@ -197,7 +217,6 @@ g++ --version
 Jika belum ada:
 
 ```bash
-sudo apt update
 sudo apt install gcc g++
 ```
 
