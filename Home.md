@@ -24,8 +24,11 @@
 ![Language C++](https://img.shields.io/badge/Language-C%2B%2B-blue?logo=cplusplus)
 ![Compiler GCC](https://img.shields.io/badge/Compiler-GCC-orange?logo=gnu)
 ![IDE VSCode](https://img.shields.io/badge/IDE-VS%20Code-blue?logo=visualstudiocode)
-![OS Linux](https://img.shields.io/badge/OS-Ubuntu-E95420?logo=ubuntu)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-24.04%20LTS-E95420?logo=ubuntu)
+![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?logo=linux)
+![Terminal](https://img.shields.io/badge/Terminal-Bash-black?logo=gnu-bash)
 ![WSL](https://img.shields.io/badge/Terminal-WSL2-0078D6?logo=windows)
+![Compiler](https://img.shields.io/badge/Compiler-GCC-orange?logo=gnu)
 
 </p>
 
