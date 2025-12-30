@@ -8,7 +8,7 @@
 <p align="center">
 
 ![Terminal](https://img.shields.io/badge/Terminal-Bash-black?logo=gnu-bash)
-![WSL](https://img.shields.io/badge/WSL-WSL2-0078D6?logo=windows)
+![Terminal](https://img.shields.io/badge/Terminal-WSL2-0078D6?logo=gnu-bash)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-22.04%20LTS-E95420?logo=ubuntu)
 ![Linux](https://img.shields.io/badge/Linux-Environment-FCC624?logo=linux)
 ![Compiler](https://img.shields.io/badge/Compiler-GCC-orange?logo=gnu)
