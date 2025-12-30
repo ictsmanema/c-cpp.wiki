@@ -160,9 +160,6 @@ Ada 3 cara buat ngerun code:<br>
 ## 📑 Penugasan
 **Yaa segitu aja tutorial modul 0 ini, waktunya... Penugasan~🤩🤩**<br>
 Tugasnya simpel aja, buatlah code c atau c++ yang menampilkan nama dan kelas kalian.<br>
-Sekian, terima kasih.. sampai jumpa di modul berikutnya. Semangat belajar✊..
+Sekian, terima kasih..<br>
+Semangat belajar✊..
 
-
-## ⏭️ Modul Selanjutnya
-
-➡️ [Modul Spesial — CLI & WSL (Ubuntu)](https://github.com/ictsmanema/c-cpp/wiki/Modul-Spesial-%E2%80%94-CLI-dan-WSL)
