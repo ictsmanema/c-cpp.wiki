@@ -57,14 +57,13 @@
 
 ## 📌 Petunjuk Penggunaan
 
-1. Pelajari materi secara **berurutan**
+1. Pelajari modul yang tersedia
 2. Setiap modul berisi:
    - 📖 Penjelasan teori  
    - 💡 Contoh kode  
    - 🧩 Latihan  
 3. Kerjakan **Latihan** untuk memperkuat pemahaman
-4. Gunakan **Studi Kasus** sebagai aplikasi nyata
-5. Diskusikan kesulitan bersama **atmin & member ICT**
+4. Diskusikan kebingungan dan kesulitan bersama **atmin & member ICT**
 
 ---
 
