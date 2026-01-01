@@ -72,7 +72,7 @@
 
 | No | Judul Modul | Materi Utama |
 |:--:|:-------------|:--------------|
-| 0 | [Instalasi dan Persiapan Lingkungan C/C++](https://github.com/ictsmanema/c-cpp/wiki/Modul-0-%E2%80%94-Instalasi-dan-Persiapan-Lingkungan-C-CPP#%EF%B8%8F-modul-0--instalasi-dan-persiapan-lingkungan-cc) | - Pengantar bahasa C & C++<br>- Instalasi compiler (GCC, MinGW, Clang)<br>- Setup VSCode<br>- Menjalankan program pertama<br>- Kompilasi via terminal | 
+| 0 | [Instalasi dan Persiapan Lingkungan C/C++](https://github.com/ictsmanema/c-cpp/wiki/Modul-0-%E2%80%94-Instalasi-dan-Persiapan-Lingkungan-C-CPP#%EF%B8%8F-modul-0--instalasi-dan-persiapan-lingkungan-cc) | - Pengantar bahasa C & C++<br>- Instalasi compiler (MinGW, GCC, dan G++)<br>- Setup VSCode<br>- Menjalankan program pertama<br>- Kompilasi via terminal | 
 | 0.5 | [CLI & Windows Subsystem for Linux (WSL)](https://github.com/ictsmanema/c-cpp/wiki/Modul-0.5-%E2%80%94-CLI-dan-WSL) | - Pengenalan CLI<br>- WSL & Ubuntu<br>- Perintah dasar Linux |
 | 0.7 | [Algoritma dan Logika Pemrograman](https://github.com/ictsmanema/c-cpp/wiki/Modul-0.7-%E2%80%94-Algoritma-dan-Logika-Pemrograman) | - Flowchart & pseudocode |
 | 1 | [Dasar Pemrograman C](https://github.com/ictsmanema/c-cpp/wiki/Modul-01-%E2%80%94-Dasar-Pemrograman-C) | - Struktur dasar program (main(), #include)<br>- Tipe data & variabel<br>- Input-output (scanf, printf)<br>- Operator aritmetika & logika<br>- Komentar & gaya penulisan<br>**Library:** <stdio.h>, <stdlib.h>, <math.h> | 
