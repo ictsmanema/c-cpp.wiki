@@ -146,7 +146,9 @@ Algoritma dapat direpresentasikan dalam 3 bentuk utama:
 ```
 
 #### Contoh 2
+<p align="center">
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/01264d32-5357-403a-932a-a711ba7ee524" />
+</p>
 
 ---
 
