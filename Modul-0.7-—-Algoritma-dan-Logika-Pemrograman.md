@@ -298,6 +298,10 @@ Contoh:
 printf("Genap");
 ```
 
+```cpp
+cout << Genap;
+```
+
 ## Pola Logika Pemrograman Dasar
 1. Sequential (Urutan)<br>
 Instruksi dijalankan berurutan dari atas ke bawah.<br>
@@ -326,6 +330,25 @@ int main() {
 }
 ```
 
+Dalam bahasa C++ :
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    int angka;
+
+    cout << "Masukkan angka: ";
+    cin >> angka;
+
+    int sisa = angka % 2;
+
+    cout << "Sisa bagi dengan 2: " << sisa << endl;
+
+    return 0;
+}
+```
+
 2. Selection (Percabangan)<br>
 Menentukan jalur berdasarkan kondisi.<br>
 Contoh:
@@ -336,12 +359,90 @@ Jika tidak
     Tampilkan "Ganjil"
 ```
 
+Dalam bahasa C :
+```c
+#include <stdio.h>
+
+int main() {
+    int angka;
+
+    printf("Masukkan angka: ");
+    scanf("%d", &angka);
+
+    if (angka % 2 == 0) {
+        printf("Genap\n");
+    } else {
+        printf("Ganjil\n");
+    }
+
+    return 0;
+}
+```
+
+Dalam bahasa C++ :
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    int angka;
+
+    cout << "Masukkan angka: ";
+    cin >> angka;
+
+    if (angka % 2 == 0) {
+        cout << "Genap" << endl;
+    } else {
+        cout << "Ganjil" << endl;
+    }
+
+    return 0;
+}
+```
+
 3. Iteration (Perulangan)<br>
 Mengulang instruksi selama kondisi terpenuhi.<br>
 Contoh:
 ```pascal
 Selama input salah
     Minta input ulang
+```
+
+Dalam bahasa C :
+```c
+#include <stdio.h>
+
+int main() {
+    int angka;
+
+    do {
+        printf("Masukkan angka positif: ");
+        scanf("%d", &angka);
+    } while (angka <= 0);
+
+    printf("Input valid: %d\n", angka);
+
+    return 0;
+}
+```
+
+Dalam bahasa C++:
+```cpp
+#include <iostream>
+using namespace std;
+
+int main() {
+    int angka;
+
+    do {
+        cout << "Masukkan angka positif: ";
+        cin >> angka;
+    } while (angka <= 0);
+
+    cout << "Input valid: " << angka << endl;
+
+    return 0;
+}
 ```
 
 ## Contoh Logika: Menentukan Genap atau Ganjil<br>
@@ -385,7 +486,7 @@ Buat algoritma **menghitung luas lahan pertanian (bentuk persegi panjang)**.
 
 ### Latihan 2 — Flowchart
 Buat flowchart untuk:
-> Menghitung luas lahan pertanian (bentuk persegi panjang)
+- Menghitung luas lahan pertanian (bentuk persegi panjang)
 
 ---
 
